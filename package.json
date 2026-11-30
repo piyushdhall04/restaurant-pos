@@ -1,0 +1,36 @@
+{
+  "name": "restaurant-pos",
+  "version": "1.0.0",
+  "description": "Touch-first restaurant POS: table service, seat billing, kitchen display routing, expo, host stand, durable print queue. Node.js + WebSockets + SQLite.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "seed": "node --disable-warning=ExperimentalWarning server/seed.js",
+    "reset": "node --disable-warning=ExperimentalWarning server/seed.js --reset",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-timeout=30000 test/acceptance.test.js"
+  },
+  "dependencies": {
+    "express": "^4.22.3",
+    "ws": "^8.23.1"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "author": "Piyush Dhall",
+  "license": "MIT",
+  "keywords": [
+    "pos",
+    "restaurant",
+    "kitchen-display",
+    "kds",
+    "websocket",
+    "sqlite",
+    "nodejs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/piyushdhall04/restaurant-pos.git"
+  },
+  "homepage": "https://github.com/piyushdhall04/restaurant-pos#readme"
+}
